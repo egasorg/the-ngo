@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="site_title">EGAS – Empowering Growth & Active Society</title>
+  <meta name="description" data-i18n-content="site_desc" content="EGAS is a youth-led NGO advancing digital literacy, civic engagement, and inclusive opportunities.">
+  <meta property="og:title" data-i18n-content="site_title" content="EGAS – Empowering Growth & Active Society">
+  <meta property="og:description" data-i18n-content="site_desc" content="Youth-led NGO advancing digital literacy, civic engagement, and inclusive opportunities.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/logo-placeholder.svg">
+  <link rel="icon" href="images/logo-placeholder.svg">
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    /* small tweaks for RTL when Arabic is active */
+    [dir="rtl"] .nav { direction: rtl; }
+    [dir="rtl"] .checks li { padding-right: 1.3rem; padding-left: 0; }
+    [dir="rtl"] .checks li::before { left: auto; right: 0; }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#home">
+        <img src="images/logo-placeholder.svg" alt="EGAS logo" width="36" height="36">
+        <span>EGAS</span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#about" data-i18n="nav_about">About</a>
+        <a href="#programs" data-i18n="nav_programs">Programs</a>
+        <a href="#news" data-i18n="nav_news">News</a>
+        <a href="#team" data-i18n="nav_team">Team</a>
+        <a class="btn" href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+      <div class="lang-switch">
+        <label for="lang" class="sr-only">Language</label>
+        <select id="lang" onchange="setLang(this.value)">
+          <option value="en">English</option>
+          <option value="ar">العربية</option>
+          <option value="tz">ⵜⴰⵎⴰⵣⵉⵖⵜ</option>
+        </select>
+      </div>
+      <button class="nav-toggle" aria-label="Open menu" onclick="toggleNav()">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero container">
+      <h1 data-i18n="hero_title">Empowering Growth &amp; Active Society</h1>
+      <p class="lead" data-i18n="hero_sub">A youth-led NGO building skills, opportunity, and community through digital literacy, civic engagement, and culture.</p>
+      <div class="cta-row">
+        <a class="btn primary" href="#programs" data-i18n="cta_programs">Explore Programs</a>
+        <a class="btn" href="#contact" data-i18n="cta_partner">Partner with Us</a>
+      </div>
+    </section>
+
+    <section id="about" class="container two-col">
+      <div>
+        <h2 data-i18n="about_title">About EGAS</h2>
+        <p data-i18n="about_text">Founded by young leaders, EGAS designs practical workshops and community projects that meet people where they are. We focus on <strong>digital safety</strong>, <strong>youth empowerment</strong>, and <strong>inclusive learning</strong>.</p>
+        <ul class="checks">
+          <li data-i18n="about_point1">Hands-on trainings in schools and community spaces</li>
+          <li data-i18n="about_point2">Open, inclusive, youth-first approach</li>
+          <li data-i18n="about_point3">Partnerships with NGOs, schools, and local councils</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3 data-i18n="facts_title">Quick Facts</h3>
+        <ul>
+          <li><strong data-i18n="facts_founded_label">Founded:</strong> <span data-i18n="facts_founded">2023 (update if needed)</span></li>
+          <li><strong data-i18n="facts_focus_label">Focus:</strong> <span data-i18n="facts_focus">Digital literacy, civic engagement</span></li>
+          <li><strong data-i18n="facts_footprint_label">Footprint:</strong> <span data-i18n="facts_footprint">Libya &amp; Mediterranean partners</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="programs" class="container">
+      <h2 data-i18n="programs_title">Programs</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="prog1_title">Digital Safety Workshops</h3>
+          <p data-i18n="prog1_text">Practical sessions on privacy, misinformation, and safer online behavior.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="prog2_title">Youth Skills &amp; Careers</h3>
+          <p data-i18n="prog2_text">CV clinics, interview prep, and mentorship with sector professionals.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="prog3_title">Community Projects</h3>
+          <p data-i18n="prog3_text">Co-created initiatives with local partners to solve real problems.</p>
+        </article>
+      </div>
+    </section>
+
+    
+    <section id="projects" class="container">
+      <h2 data-i18n="projects_title">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="proj1_title">“Peace Message” Initiative</h3>
+          <p data-i18n="proj1_text">Community peace-awareness activities supported by partners such as UNDP Libya and LCDHR. (Add photos & details.)</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="proj2_title">Digital Safety & Literacy</h3>
+          <p data-i18n="proj2_text">Workshops for youth on privacy, misinformation, and safe online behavior.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="proj3_title">Environment & Cleanup Days</h3>
+          <p data-i18n="proj3_text">Community cleanups and awareness with local & international partners. (Add links & dates.)</p>
+        </article>
+      </div>
+    </section>
+
+
+    <section id="news" class="container">
+      <h2 data-i18n="news_title">News &amp; Updates</h2>
+      <p data-i18n="news_intro">Add short updates here (events, calls for volunteers, partnerships). You can also link to Instagram or Facebook.</p>
+      <ul class="news">
+        <li><time datetime="2025-09-04">4 Sep 2025</time> <span data-i18n="news_item1">EGAS website goes live 🎉</span></li>
+      </ul>
+    </section>
+
+    <section id="team" class="container">
+      <h2 data-i18n="team_title">Team</h2>
+      <div class="grid">
+        <article class="card">
+          <h3 data-i18n="team1_title">Founder / Media Lead</h3>
+          <p data-i18n="team1_text">Short bio. Photo and links can go here.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="team2_title">Programs Coordinator</h3>
+          <p data-i18n="team2_text">Short bio. Photo and links can go here.</p>
+        </article>
+        <article class="card">
+          <h3 data-i18n="team3_title">Volunteers</h3>
+          <p data-i18n="team3_text">Join our volunteer network to support workshops and events.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="container two-col">
+      <div>
+        <h2 data-i18n="contact_title">Contact</h2>
+        <p data-i18n="contact_intro">For partnerships, media, or volunteering, reach out any time.</p>
+        <p><strong data-i18n="contact_email_label">Email:</strong> <a id="contactEmail" href="mailto:hello@egas.org">hello@egas.org</a></p>
+        <p><strong data-i18n="contact_instagram_label">Instagram:</strong> <a href="#" target="_blank" rel="noopener" id="instaLink" data-i18n="contact_instagram_text">Add link</a></p>
+      </div>
+      <form class="card" action="mailto:hello@egas.org" method="post" enctype="text/plain">
+        <h3 data-i18n="contact_form_title">Quick Message</h3>
+        <label data-i18n="contact_form_name">Name <input name="name" required></label>
+        <label data-i18n="contact_form_email">Email <input name="email" type="email" required></label>
+        <label data-i18n="contact_form_msg">Message <textarea name="message" rows="4" required></textarea></label>
+        <button class="btn primary" type="submit" data-i18n="contact_form_send">Send</button>
+        <p class="small" data-i18n="contact_form_note">Note: This uses your email app. For a real form, use services like Formspree or Netlify Forms.</p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> EGAS. <span data-i18n="rights">All rights reserved.</span></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
